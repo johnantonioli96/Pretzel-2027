@@ -1,0 +1,602 @@
+{
+  "players": [
+    "John Antonioli",
+    "Player 2",
+    "Player 3",
+    "Player 4",
+    "Player 5",
+    "Player 6",
+    "Player 7",
+    "Player 8",
+    "Player 9"
+  ],
+  "picks": [
+    [
+      {
+        "name": "Liontown Resources",
+        "ticker": "ASX:LTR",
+        "start": null,
+        "latest": null,
+        "forecast": null
+      },
+      {
+        "name": "Deep Yellow",
+        "ticker": "ASX:DYL",
+        "start": null,
+        "latest": null,
+        "forecast": null
+      },
+      {
+        "name": "IperionX",
+        "ticker": "ASX:IPX",
+        "start": null,
+        "latest": null,
+        "forecast": null
+      },
+      {
+        "name": "Uranium",
+        "ticker": "Benchmark TBD",
+        "start": null,
+        "latest": null,
+        "forecast": null
+      },
+      {
+        "name": "Lovisa (notable mentions TLS, MYR)",
+        "ticker": "ASX:LOV",
+        "start": null,
+        "latest": null,
+        "forecast": null
+      },
+      {
+        "name": "Okta",
+        "ticker": "NASDAQ:OKTA",
+        "start": null,
+        "latest": null,
+        "forecast": null
+      },
+      {
+        "name": "Property Trusts",
+        "ticker": "Benchmark TBD",
+        "start": null,
+        "latest": null,
+        "forecast": null
+      },
+      {
+        "name": "Gold price prediction",
+        "ticker": "USD/oz",
+        "start": null,
+        "latest": null,
+        "forecast": 4720
+      },
+      {
+        "name": "Denmark / Copenhagen 25",
+        "ticker": "OMXC25",
+        "start": null,
+        "latest": null,
+        "forecast": null
+      }
+    ],
+    [
+      {
+        "name": "",
+        "ticker": "",
+        "start": null,
+        "latest": null,
+        "forecast": null
+      },
+      {
+        "name": "",
+        "ticker": "",
+        "start": null,
+        "latest": null,
+        "forecast": null
+      },
+      {
+        "name": "",
+        "ticker": "",
+        "start": null,
+        "latest": null,
+        "forecast": null
+      },
+      {
+        "name": "",
+        "ticker": "",
+        "start": null,
+        "latest": null,
+        "forecast": null
+      },
+      {
+        "name": "",
+        "ticker": "",
+        "start": null,
+        "latest": null,
+        "forecast": null
+      },
+      {
+        "name": "",
+        "ticker": "",
+        "start": null,
+        "latest": null,
+        "forecast": null
+      },
+      {
+        "name": "",
+        "ticker": "",
+        "start": null,
+        "latest": null,
+        "forecast": null
+      },
+      {
+        "name": "",
+        "ticker": "",
+        "start": null,
+        "latest": null,
+        "forecast": null
+      },
+      {
+        "name": "",
+        "ticker": "",
+        "start": null,
+        "latest": null,
+        "forecast": null
+      }
+    ],
+    [
+      {
+        "name": "",
+        "ticker": "",
+        "start": null,
+        "latest": null,
+        "forecast": null
+      },
+      {
+        "name": "",
+        "ticker": "",
+        "start": null,
+        "latest": null,
+        "forecast": null
+      },
+      {
+        "name": "",
+        "ticker": "",
+        "start": null,
+        "latest": null,
+        "forecast": null
+      },
+      {
+        "name": "",
+        "ticker": "",
+        "start": null,
+        "latest": null,
+        "forecast": null
+      },
+      {
+        "name": "",
+        "ticker": "",
+        "start": null,
+        "latest": null,
+        "forecast": null
+      },
+      {
+        "name": "",
+        "ticker": "",
+        "start": null,
+        "latest": null,
+        "forecast": null
+      },
+      {
+        "name": "",
+        "ticker": "",
+        "start": null,
+        "latest": null,
+        "forecast": null
+      },
+      {
+        "name": "",
+        "ticker": "",
+        "start": null,
+        "latest": null,
+        "forecast": null
+      },
+      {
+        "name": "",
+        "ticker": "",
+        "start": null,
+        "latest": null,
+        "forecast": null
+      }
+    ],
+    [
+      {
+        "name": "",
+        "ticker": "",
+        "start": null,
+        "latest": null,
+        "forecast": null
+      },
+      {
+        "name": "",
+        "ticker": "",
+        "start": null,
+        "latest": null,
+        "forecast": null
+      },
+      {
+        "name": "",
+        "ticker": "",
+        "start": null,
+        "latest": null,
+        "forecast": null
+      },
+      {
+        "name": "",
+        "ticker": "",
+        "start": null,
+        "latest": null,
+        "forecast": null
+      },
+      {
+        "name": "",
+        "ticker": "",
+        "start": null,
+        "latest": null,
+        "forecast": null
+      },
+      {
+        "name": "",
+        "ticker": "",
+        "start": null,
+        "latest": null,
+        "forecast": null
+      },
+      {
+        "name": "",
+        "ticker": "",
+        "start": null,
+        "latest": null,
+        "forecast": null
+      },
+      {
+        "name": "",
+        "ticker": "",
+        "start": null,
+        "latest": null,
+        "forecast": null
+      },
+      {
+        "name": "",
+        "ticker": "",
+        "start": null,
+        "latest": null,
+        "forecast": null
+      }
+    ],
+    [
+      {
+        "name": "",
+        "ticker": "",
+        "start": null,
+        "latest": null,
+        "forecast": null
+      },
+      {
+        "name": "",
+        "ticker": "",
+        "start": null,
+        "latest": null,
+        "forecast": null
+      },
+      {
+        "name": "",
+        "ticker": "",
+        "start": null,
+        "latest": null,
+        "forecast": null
+      },
+      {
+        "name": "",
+        "ticker": "",
+        "start": null,
+        "latest": null,
+        "forecast": null
+      },
+      {
+        "name": "",
+        "ticker": "",
+        "start": null,
+        "latest": null,
+        "forecast": null
+      },
+      {
+        "name": "",
+        "ticker": "",
+        "start": null,
+        "latest": null,
+        "forecast": null
+      },
+      {
+        "name": "",
+        "ticker": "",
+        "start": null,
+        "latest": null,
+        "forecast": null
+      },
+      {
+        "name": "",
+        "ticker": "",
+        "start": null,
+        "latest": null,
+        "forecast": null
+      },
+      {
+        "name": "",
+        "ticker": "",
+        "start": null,
+        "latest": null,
+        "forecast": null
+      }
+    ],
+    [
+      {
+        "name": "",
+        "ticker": "",
+        "start": null,
+        "latest": null,
+        "forecast": null
+      },
+      {
+        "name": "",
+        "ticker": "",
+        "start": null,
+        "latest": null,
+        "forecast": null
+      },
+      {
+        "name": "",
+        "ticker": "",
+        "start": null,
+        "latest": null,
+        "forecast": null
+      },
+      {
+        "name": "",
+        "ticker": "",
+        "start": null,
+        "latest": null,
+        "forecast": null
+      },
+      {
+        "name": "",
+        "ticker": "",
+        "start": null,
+        "latest": null,
+        "forecast": null
+      },
+      {
+        "name": "",
+        "ticker": "",
+        "start": null,
+        "latest": null,
+        "forecast": null
+      },
+      {
+        "name": "",
+        "ticker": "",
+        "start": null,
+        "latest": null,
+        "forecast": null
+      },
+      {
+        "name": "",
+        "ticker": "",
+        "start": null,
+        "latest": null,
+        "forecast": null
+      },
+      {
+        "name": "",
+        "ticker": "",
+        "start": null,
+        "latest": null,
+        "forecast": null
+      }
+    ],
+    [
+      {
+        "name": "",
+        "ticker": "",
+        "start": null,
+        "latest": null,
+        "forecast": null
+      },
+      {
+        "name": "",
+        "ticker": "",
+        "start": null,
+        "latest": null,
+        "forecast": null
+      },
+      {
+        "name": "",
+        "ticker": "",
+        "start": null,
+        "latest": null,
+        "forecast": null
+      },
+      {
+        "name": "",
+        "ticker": "",
+        "start": null,
+        "latest": null,
+        "forecast": null
+      },
+      {
+        "name": "",
+        "ticker": "",
+        "start": null,
+        "latest": null,
+        "forecast": null
+      },
+      {
+        "name": "",
+        "ticker": "",
+        "start": null,
+        "latest": null,
+        "forecast": null
+      },
+      {
+        "name": "",
+        "ticker": "",
+        "start": null,
+        "latest": null,
+        "forecast": null
+      },
+      {
+        "name": "",
+        "ticker": "",
+        "start": null,
+        "latest": null,
+        "forecast": null
+      },
+      {
+        "name": "",
+        "ticker": "",
+        "start": null,
+        "latest": null,
+        "forecast": null
+      }
+    ],
+    [
+      {
+        "name": "",
+        "ticker": "",
+        "start": null,
+        "latest": null,
+        "forecast": null
+      },
+      {
+        "name": "",
+        "ticker": "",
+        "start": null,
+        "latest": null,
+        "forecast": null
+      },
+      {
+        "name": "",
+        "ticker": "",
+        "start": null,
+        "latest": null,
+        "forecast": null
+      },
+      {
+        "name": "",
+        "ticker": "",
+        "start": null,
+        "latest": null,
+        "forecast": null
+      },
+      {
+        "name": "",
+        "ticker": "",
+        "start": null,
+        "latest": null,
+        "forecast": null
+      },
+      {
+        "name": "",
+        "ticker": "",
+        "start": null,
+        "latest": null,
+        "forecast": null
+      },
+      {
+        "name": "",
+        "ticker": "",
+        "start": null,
+        "latest": null,
+        "forecast": null
+      },
+      {
+        "name": "",
+        "ticker": "",
+        "start": null,
+        "latest": null,
+        "forecast": null
+      },
+      {
+        "name": "",
+        "ticker": "",
+        "start": null,
+        "latest": null,
+        "forecast": null
+      }
+    ],
+    [
+      {
+        "name": "",
+        "ticker": "",
+        "start": null,
+        "latest": null,
+        "forecast": null
+      },
+      {
+        "name": "",
+        "ticker": "",
+        "start": null,
+        "latest": null,
+        "forecast": null
+      },
+      {
+        "name": "",
+        "ticker": "",
+        "start": null,
+        "latest": null,
+        "forecast": null
+      },
+      {
+        "name": "",
+        "ticker": "",
+        "start": null,
+        "latest": null,
+        "forecast": null
+      },
+      {
+        "name": "",
+        "ticker": "",
+        "start": null,
+        "latest": null,
+        "forecast": null
+      },
+      {
+        "name": "",
+        "ticker": "",
+        "start": null,
+        "latest": null,
+        "forecast": null
+      },
+      {
+        "name": "",
+        "ticker": "",
+        "start": null,
+        "latest": null,
+        "forecast": null
+      },
+      {
+        "name": "",
+        "ticker": "",
+        "start": null,
+        "latest": null,
+        "forecast": null
+      },
+      {
+        "name": "",
+        "ticker": "",
+        "start": null,
+        "latest": null,
+        "forecast": null
+      }
+    ]
+  ],
+  "goldActual": null,
+  "updated": ""
+}
